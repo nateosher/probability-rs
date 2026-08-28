@@ -4,7 +4,7 @@
 //! Initial features:
 //! - Internal pseudo-random number generator (SplitMix64)
 //! - Generic trait `Continuous`
-//! - Distributions: Uniform, Normal, Exponential
+//! - Distributions: Uniform, Normal, Exponential, Pareto
 //! - Simple discrete distribution: Bernoulli
 //! - PDF, CDF, inverse CDF (quantile), mean and variance
 //! - Allocation-free sampling
